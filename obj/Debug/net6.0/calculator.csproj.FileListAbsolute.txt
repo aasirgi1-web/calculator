@@ -1,0 +1,15 @@
+D:\Pemorograman 0888\calculator\bin\Debug\net6.0\calculator.exe
+D:\Pemorograman 0888\calculator\bin\Debug\net6.0\calculator.deps.json
+D:\Pemorograman 0888\calculator\bin\Debug\net6.0\calculator.runtimeconfig.json
+D:\Pemorograman 0888\calculator\bin\Debug\net6.0\calculator.dll
+D:\Pemorograman 0888\calculator\bin\Debug\net6.0\ref\calculator.dll
+D:\Pemorograman 0888\calculator\bin\Debug\net6.0\calculator.pdb
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.csproj.AssemblyReference.cache
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.AssemblyInfoInputs.cache
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.AssemblyInfo.cs
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.csproj.CoreCompileInputs.cache
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.dll
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\ref\calculator.dll
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.pdb
+D:\Pemorograman 0888\calculator\obj\Debug\net6.0\calculator.genruntimeconfig.cache
